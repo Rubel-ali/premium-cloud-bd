@@ -1,0 +1,146 @@
+{
+  "products": [
+    {
+      "name": "Claude Pro",
+      "slug": "claude-pro",
+      "description": "Get access to Claude 3.5 Sonnet, Claude 3 Opus, 5x more messages, and early access to new features.",
+      "price": 1200,
+      "image": "",
+      "category": "AI Tools",
+      "status": "Active",
+      "_id": "prod_seed_1",
+      "createdAt": "2026-06-28T17:04:21.504Z",
+      "updatedAt": "2026-06-28T17:04:21.509Z"
+    },
+    {
+      "name": "ChatGPT Plus",
+      "slug": "chatgpt-plus",
+      "description": "Access to GPT-4o, GPT-4, custom GPTs, image generation with DALL-E, and faster response times.",
+      "price": 1300,
+      "image": "",
+      "category": "AI Tools",
+      "status": "Active",
+      "_id": "prod_seed_2",
+      "createdAt": "2026-06-28T17:04:21.510Z",
+      "updatedAt": "2026-06-28T17:04:21.510Z"
+    },
+    {
+      "name": "Canva Pro",
+      "slug": "canva-pro",
+      "description": "Unlock premium templates, brand kits, background remover, premium fonts, and social scheduling.",
+      "price": 199,
+      "image": "",
+      "category": "Design",
+      "status": "Active",
+      "_id": "prod_seed_3",
+      "createdAt": "2026-06-28T17:04:21.510Z",
+      "updatedAt": "2026-06-28T17:04:21.510Z"
+    },
+    {
+      "name": "Cursor Pro",
+      "slug": "cursor-pro",
+      "description": "The AI-first code editor. Get unlimited completions, fast GPT-4/Claude 3.5 requests, and advanced codebase search.",
+      "price": 1500,
+      "image": "",
+      "category": "AI Tools",
+      "status": "Active",
+      "_id": "prod_seed_4",
+      "createdAt": "2026-06-28T17:04:21.510Z",
+      "updatedAt": "2026-06-28T17:07:00.318Z"
+    },
+    {
+      "name": "Perplexity Pro",
+      "slug": "perplexity-pro",
+      "description": "Unlock Pro Search, co-pilot capability, upload files (PDFs, images), and choose your preferred AI model.",
+      "price": 1100,
+      "image": "",
+      "category": "AI Tools",
+      "status": "Active",
+      "_id": "prod_seed_5",
+      "createdAt": "2026-06-28T17:04:21.510Z",
+      "updatedAt": "2026-06-28T17:04:21.510Z"
+    },
+    {
+      "name": "Chat GPT",
+      "slug": "chat-gpt",
+      "description": "dfdfdsfdsfdf",
+      "price": 10000,
+      "image": "dfdsfdsfdsfdsfd",
+      "category": "AI Tools",
+      "status": "Active",
+      "_id": "prod_n0bi3nfgl",
+      "createdAt": "2026-06-28T17:07:39.239Z",
+      "updatedAt": "2026-06-28T17:07:56.115Z"
+    },
+    {
+      "name": "gdfgfgfg",
+      "slug": "gdfgfgfg",
+      "description": "dfdsfdfddfdfdfdfdffdf",
+      "price": 1000,
+      "image": "dfdfdfdfdf",
+      "category": "AI Tools",
+      "status": "Active",
+      "_id": "prod_nizvzf100",
+      "createdAt": "2026-06-29T02:22:48.492Z",
+      "updatedAt": "2026-06-29T02:22:48.492Z"
+    }
+  ],
+  "orders": [
+    {
+      "customerName": "dfdsfdsfd",
+      "phone": "01738349069",
+      "email": "dfdsfdsfdf@dfdff.com",
+      "facebookLink": "https://www.facebook.com/",
+      "products": [
+        {
+          "productId": "prod_seed_4",
+          "name": "Cursor Pro",
+          "price": 1500,
+          "quantity": 2,
+          "image": ""
+        }
+      ],
+      "totalAmount": 3000,
+      "paymentMethod": "bKash",
+      "senderNumber": "01738349069",
+      "transactionId": "dfdsfdsfdsfdfdfdsf",
+      "orderId": "PCB-374068",
+      "paymentStatus": "Completed",
+      "orderStatus": "Completed",
+      "_id": "ord_oezwi03md",
+      "createdAt": "2026-06-28T17:11:35.268Z"
+    },
+    {
+      "customerName": "Melon Ali",
+      "phone": "01738349069",
+      "email": "melonali200@gmail.com",
+      "facebookLink": "https://www.facebook.com/",
+      "products": [
+        {
+          "productId": "prod_seed_3",
+          "name": "Canva Pro",
+          "price": 199,
+          "quantity": 1,
+          "image": ""
+        }
+      ],
+      "totalAmount": 199,
+      "paymentMethod": "Rocket",
+      "senderNumber": "01738349069",
+      "transactionId": "dfdsfdsfdsfdfdfdsf",
+      "orderId": "PCB-382768",
+      "paymentStatus": "Pending Verification",
+      "orderStatus": "Pending",
+      "_id": "ord_5gu17sitn",
+      "createdAt": "2026-06-28T17:28:28.702Z"
+    }
+  ],
+  "admins": [
+    {
+      "name": "Super Admin",
+      "email": "admin@premiumcloud.bd",
+      "password": "$2b$10$g4lW50oLMQ5l36EONeQdC.tn4y9ROuYOqlExU7xbfB5FB.LN6oExa",
+      "_id": "admin_seed_1"
+    }
+  ]
+}
